@@ -27,7 +27,7 @@ pip install -r requirements.txt
 ### 2. 執行程式
 
 ```bash
-python main.py
+python stock/stock.py
 
 ```
 
